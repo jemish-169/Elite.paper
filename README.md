@@ -1,21 +1,19 @@
 # Elite.Paper
 
-<img src="assets/icon.svg" width="80" height="80" alt="Elite.Paper app icon">
-
-Elite.Paper helps teachers create print-ready exams from reusable question paper blueprints.
-
-## Live app
-
-[View Web App](https://elite-paper.vercel.app/)
-
 ## Features
+- **Reusable exam blueprints**: Start with a board, grade, subject, and template. Configure sections, marks, and question types in the editor.
+- **Searchable question bank**: Find questions matching each slot's marks and question type. Write custom questions, save them for reuse, and add optional “OR” alternatives.
+- **Paper variants**: Shuffle objective questions and multiple-choice options while preserving the descriptive sections.
+- **A4 preview and PDF exports**: Preview the layout and export PDFs for individual papers, multiple variants, and answer keys.
 
-- Start with a board, grade, subject, and template. Configure sections, marks, and question types in the editor.
-- Search a question bank filtered by each slot's marks and question type. Write custom questions, save them for reuse, and add optional “OR” alternatives.
-- Generate paper variants that shuffle objective questions and multiple-choice options while preserving the descriptive sections.
-- Preview the A4 layout and export PDFs for individual papers, multiple variants, and answer keys.
+## Live Demo
 
-## Technology stack
+View the Elite.Paper web app: [https://elite-paper.vercel.app/](https://elite-paper.vercel.app/)
 
-- React, TypeScript, and TanStack Start for the web application.
-- Supabase for the question bank and application data.
+## Technology Stack
+
+- **Web App**:
+  - **React and TypeScript** – Question paper editor and web interface
+  - **TanStack Start** – Web application framework
+- **Backend**:
+  - **Supabase** – Question bank and application data
